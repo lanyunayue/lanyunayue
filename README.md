@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=24&duration=2500&pause=800&color=2F80ED&center=true&vCenter=true&width=600&lines=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88+%7C+%E6%B1%BD%E8%BD%A6%E7%94%B5%E5%AD%90;C%2FC%2B%2B+%7C+STM32+%7C+CAN-FD+%7C+FOC+%7C+Linux;2026+%E5%B1%8A%E6%A0%A1%E6%8B%9B+%F0%9F%91%8B+%E6%AC%A2%E8%BF%8E%E8%81%94%E7%B3%BB)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=24&duration=2500&pause=800&color=2F80ED&center=true&vCenter=true&width=600&lines=%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88+%7C+%E8%BD%A6%E8%BD%BD%E6%B5%8B%E8%AF%95+%7C+%E7%A1%AC%E4%BB%B6%E6%B5%8B%E8%AF%95;C%2FC%2B%2B+%7C+STM32+%7C+CAN-FD+%7C+FOC+%7C+Linux;2026+%E5%B1%8A%E6%A0%A1%E6%8B%9B+%F0%9F%91%8B+%E6%AC%A2%E8%BF%8E%E8%81%94%E7%B3%BB)](https://git.io/typing-svg)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 ### 🎯 求职方向
 
-> **嵌入式软件工程师 / 汽车电子（硬件开发）/ 机器人嵌入式** — 2026 届校招，可即刻到岗
+> **测试开发工程师（硬件测试 / 车载测试 / 机器人测试）** — 2026 届校招，可即刻到岗
 
 ---
 
@@ -165,7 +165,7 @@ Python CAN 总线工具集：报文构造与解析、DBC 批量解码、日志�
 
 ### 📫 联系我
 
-> 🔍 **正在寻找嵌入式软件 / 汽车电子 / 机器人方向的校招机会**
+> 🔍 **正在寻找测试开发（硬件测试 / 车载测试 / 机器人测试）方向的校招机会**
 >
 > 如果你有合适的机会，或者想交流技术，欢迎联系！
 
