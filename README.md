@@ -1,16 +1,14 @@
-## 👋 你好，我是巫伟鑫
+## 👋 你好，我是 lanyunayue
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=24&duration=2500&pause=800&color=2F80ED&center=true&vCenter=true&width=600&lines=%E6%99%BA%E8%83%BD%E5%BA%A7%E8%88%B1%E7%B3%BB%E7%BB%9F%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81%20%7C%20%E6%99%BA%E8%83%BD%E7%BD%91%E8%81%94%E6%B1%BD%E8%BD%A6%20%7C%20%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%B5%8B%E8%AF%95;HarmonyOS%20%7C%20AUTOSAR%20%7C%20MDC300%20%7C%20CAN-FD%20%7C%20%E4%BC%A0%E6%84%9F%E5%99%A8%E8%9E%8D%E5%90%88;2027%20%E5%B1%8A%E6%A0%A1%E6%8B%9B%20%F0%9F%91%8B%20%E6%AC%A2%E8%BF%8E%E8%81%94%E7%B3%BB)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=24&duration=2500&pause=800&color=2F80ED&center=true&vCenter=true&width=600&lines=%E6%99%BA%E8%83%BD%E5%BA%A7%E8%88%B1%E7%B3%BB%E7%BB%9F%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81%20%7C%20%E6%99%BA%E8%83%BD%E7%BD%91%E8%81%94%E6%B1%BD%E8%BD%A6%20%7C%20%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%B5%8B%E8%AF%95;HarmonyOS%20%7C%20AUTOSAR%20%7C%20MDC300%20%7C%20CAN-FD%20%7C%20%E4%BC%A0%E6%84%9F%E5%99%A8%E8%9E%8D%E5%90%88)](https://git.io/typing-svg)
 
 </div>
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-lanyunayue-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/lanyunayue)
-[![Email](https://img.shields.io/badge/Email-wwxwuweixin%40qq.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:wwxwuweixin@qq.com)
-[![Location](https://img.shields.io/badge/%E4%BD%8D%E7%BD%AE-%E6%B7%B1%E5%9C%B3-4285F4?style=flat-square&logo=google-maps&logoColor=white)]()
 
 </div>
 
@@ -18,22 +16,22 @@
 
 ### 🎯 求职方向
 
-> **智能座舱 / 智能网联汽车 · 系统技术支持与测试** — 2027 届校招，可即刻到岗
+> **智能座舱 / 智能网联汽车 · 系统技术支持与测试** — 2027 届，可即刻到岗
 
 ---
 
 ### 🎓 教育背景
 
-**深圳信息职业技术大学** · 汽车智能技术（华为鸿蒙班）· 2024.09 - 2027.06
-- **GPA**: 3.46 / 5.0 · 专业排名前 5% · 班长 · 智能网联社社长
-- **奖学金与荣誉**: 校学业二等奖学金 · 企业鸿蒙奖学金 · 优秀外聘代表 · 三好学生
-- **核心课程**: 人工智能导论（90）· 智能汽车环境感知技术（96）· 车载网络技术（91）· 开源鸿蒙嵌入式系统开发 · 模拟/数字电子技术 · Python 程序设计 · 高等数学
+**计算机与嵌入式相关方向 · 2027 届**
+
+- 系统学习嵌入式系统、车载网络、传感器融合、Python 与目标检测等课程
+- 具备硬件调试与软件实现结合的项目实践经历
 
 ---
 
 ### 💼 实习经历
 
-**泛太科技有限公司** · 产品部门 ｜ 智能座舱系统技术支持实习生 ｜ 2025.06 - 2025.12
+**智能座舱系统技术支持实习生** ｜ 产品与测试方向
 
 - **硬件上电与可靠性测试**：负责无人车硬件上电与整机调试，执行 EMC / 环境可靠性测试，完成硬件安装与故障排查
 - **系统功能测试**：开展系统启动 / 睡眠唤醒 / 升级等功能验证与回归测试，累计完成 6 台无人车的功能验证与回归闭环
@@ -44,16 +42,16 @@
 
 ### 🚀 项目经历
 
-**CMG 世界机器人登泰山大赛** ｜ 团队成员 ｜ 2026.08 - 至今
+**机器人赛事** ｜ 团队成员
 
 - 参与四足机器狗的整机测试工作，覆盖功能验证与环境适应性测试，支撑赛事演示与交付
 
-**计算机设计大赛 · AI 视觉挑战赛** ｜ 团队负责人 ｜ 2026.02 - 2026.07
+**AI 视觉挑战赛** ｜ 团队负责人
 
 - 主导目标感知算法优化：构建轻量基线 + Teacher 双模型方案，提升复杂场景下的目标检测精度与推理效率
-- 📄 **成果**：获发明专利与软件著作权（CPA2612121CN-DYC）
+- 📄 **成果**：获得发明专利与软件著作权
 
-**全国工业和信息化技术技能大赛** ｜ 团队负责人 ｜ 2024.11 - 2025.03
+**工信部技术技能大赛** ｜ 团队负责人
 
 - 基于华为 MDC300 平台进行智能车传感器功能开发，遵循 AUTOSAR 架构完成多传感器（IMU / 激光雷达 / CAN-FD）数据接入与融合处理
 - 完成交叉编译与远程部署，实现传感器功能的实车验证
@@ -62,11 +60,11 @@
 
 ### 🏆 竞赛与荣誉
 
-- 📄 发明专利与软件著作权《漏检目标异构干预恢复审计方法》（已获得）
-- 🥇 2025 深圳信息职业技术大学数学建模大赛 · 校级一等奖
-- 🥉 2025 第三届全国工业和信息化技术技能大赛 · 广东省三等奖
-- 🥉 2026 AI 视觉挑战赛 · 广东省三等奖
-- 🏅 2026 全国汽车电子设计大赛 · 广东省优胜奖
+- 📄 发明专利与软件著作权（已获得）
+- 🥇 数学建模大赛 · 校级一等奖
+- 🥉 全国工业和信息化技术技能大赛 · 省级三等奖
+- 🥉 AI 视觉挑战赛 · 省级三等奖
+- 🏅 全国汽车电子设计大赛 · 省级优胜奖
 
 ### 🎖️ 证书
 
@@ -128,7 +126,7 @@ C 语言 PID 控制器库：位置式/增量式、积分分离、抗积分饱和
 
 **[📡 sensor-data-toolkit](https://github.com/lanyunayue/sensor-data-toolkit)**
 
-实习期间开发的车载传感器测试工具：CAN 数据解析（DBC）、信号可视化、测试报告自动生成。
+车载传感器测试工具：CAN 数据解析（DBC）、信号可视化、测试报告自动生成。
 
 `Python` `CAN` `DBC` `数据分析`
 
@@ -170,7 +168,7 @@ Python CAN 总线工具集：报文构造与解析、DBC 批量解码、日志�
 ### 📊 GitHub 统计
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lanyunayue&show_icons=true&theme=vue&hide_border=true&include_all_commits=true&count_private=true&hide_title=true&hide=issues,contribs"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lanyunayue&show_icons=true&theme=vue&hide_border=true&include_all_commits=true&count_private=false&hide_title=true&hide=issues,contribs"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lanyunayue&layout=compact&theme=vue&hide_border=true&langs_count=8&hide_title=true"/>
 </div>
 
@@ -178,13 +176,13 @@ Python CAN 总线工具集：报文构造与解析、DBC 批量解码、日志�
 
 ### 📫 联系我
 
-> 🔍 **正在寻找智能座舱 / 智能网联汽车方向的 2027 届校招机会**
+> 🔍 **正在寻找智能座舱 / 智能网联汽车方向的机会**
 >
-> 如果你有合适的机会，或者想交流技术，欢迎联系！
+> 欢迎通过 GitHub 交流。
 
 <div align="center">
 
-📧 wwxwuweixin@qq.com
+[GitHub](https://github.com/lanyunayue)
 
 </div>
 
